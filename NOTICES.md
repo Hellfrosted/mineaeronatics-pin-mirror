@@ -393,3 +393,86 @@ GPL-3.0 (`Nomadic Tents`, `Ruminate`), LGPL-2.1 (`Spice of Life: Carrot Edition`
 LGPL-3.0 (`ObserverLib`, `YAMO`), MPL-2.0 (not mirrored), PolyForm Shield 1.0.0
 (`Create: Lightworks`, nested Sable Companion Common 1.4.2) texts are attached or embedded
 as listed per file above. See `SOURCE-OFFER.md` for copyleft source offers.
+
+## Update release `pins-2026-12-30` (six updated pins)
+
+The following unmodified JARs and attached licence files were added in release `pins-2026-12-30`.
+The sections above document release `pins-2026-12-21` and remain unchanged for provenance.
+
+### alltheleaks-2.0.0-1.21.1-neoforge.jar
+
+- Project: **AllTheLeaks (Memory Leak Fix)** 2.0.0+1.21.1-neoforge
+- Licence: **MIT**
+- Authors: Uncandango
+- Size: 757,150 bytes
+- SHA-256: `50d3be75c2ca08a6d942f5c4a1fa6458f88c61b84a26d221e1d0ad83c4d3071a`
+- SHA-1: `1f4b2a957a63b04791c238734a6bdaa714d79251`
+- SHA-512: `e8c6def2354d2f26a60050323cf762d1c184c52fd417ccaf24b2bea5bbae65093ae300cebcb34bf8577cfa9f5c249a4e52f4e1af9cbb0dddcff67bf4ce8ed616`
+- Upstream: https://www.curseforge.com/minecraft/mc-mods/alltheleaks
+- Source: https://github.com/pietro-lopes/AllTheLeaks
+- Bundled nested components (unchanged inside the JAR): HeapLeaks 1.4.1 (`META-INF/jarjar/dev.uncandango.heapleaks.heapleaks-1.4.1.jar`) — author's embedded helper library for the same MIT AllTheLeaks project, no separate licence file; and MixinSquared 0.3.9 (`META-INF/jarjar/mixinsquared-neoforge-0.3.9.jar`) — MIT, Copyright (c) 2023-present Bawnorton and 2022-present LlamaLad7.
+
+### create_more_envelopes-6.0.0-neoforge-1.21.1.jar
+
+- Project: **Create Aeronautics: Glass envelopes (More Envelopes)** 10.0.0 (file named 6.0.0)
+- Licence: **MIT License**
+- Authors: __foxtrot_
+- Size: 301,618 bytes
+- SHA-256: `845dc2424601063af070a8f2d0a3b8d040a47fe8a0d1404b8b24a0d637dcb1a4`
+- SHA-1: `ced142ed0b83bb2d283943c41749abb45d338c1e`
+- SHA-512: `379b7d12695c6e73a601e48ecd7b77f8488ea515d72ca7d0f2739c2a7af094843ac13190d346092cbfa6462a7d457d0211bacc14f4d6d116a397785c38f01c1a`
+- Upstream: https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-more-envelopes
+
+### create-odometer-neoforge-1.21.1-1.3.0.jar
+
+- Project: **Create: Aeronautics Odometer** 1.3.0
+- Licence: **MIT**
+- Authors: diggydwarff
+- Size: 156,799 bytes
+- SHA-256: `db63e64d74009c97eb83e3a5deb267753330ed69cdc8f901594a6ff1af373b6c`
+- SHA-1: `2011ed1362384f0eabf5b5e489fa70ec2f50b2f1`
+- SHA-512: `4aac1b97e59c3a0c7186a63cd4bbf23bc8273c60d1cebb619d21002baa9b184de03069bb4bc8730c28fe1a543149f8b666dc98a755b50b972c53e895e492b88f`
+- Upstream: https://www.curseforge.com/minecraft/mc-mods/create-odometer
+- Source: https://github.com/diggydwarff/create-odometer
+- Embedded licence file: `LICENSE` in the JAR; attached as `create-odometer-neoforge-1.21.1-1.3.0-LICENSE.txt` (SHA-256 `4a3bb7682f0bede7a1ecd05dc1d79061ec591b07da83756844c1e13017eb46c1`)
+
+### Create_Step_Up-1.21.1-0.4.0.jar
+
+- Project: **Create: Step Up** 0.4.0
+- Licence: **MIT**
+- Authors: ModDew
+- Copyright: Copyright (c) 2026 ModDew
+- Size: 1,966,451 bytes
+- SHA-256: `63d000ac382172d6d6e94f8658563323474435d39223f3df2118f85aef220f75`
+- SHA-1: `4c98e378aaad8eb9697337e8d97f2f103a201bba`
+- SHA-512: `a5fd6ba51e86806cec6702fddb61140271a5dcdf68d44f298ddf7a57037ace9a1def00a8a35642afd24f97bc2ed75986258160f1974ef76ada3d850863bb24b5`
+- Upstream: https://www.curseforge.com/minecraft/mc-mods/create-step-up
+- Embedded licence file: `LICENSE` in the JAR; attached as `Create_Step_Up-1.21.1-0.4.0-LICENSE.txt` (SHA-256 `c165545fd3981d54d77e43a6988e9c5c8a697b4d1165cac1313a4617f5bdb6c0`)
+
+### createlightworks-neoforge-1.21.1-1.3.1.jar
+
+- Project: **Create: Lightworks** 1.3.1
+- Licence: **PolyForm-Shield-1.0.0 (+ Required Notice; additional permission 1 allows unmodified distribution in modpacks)**
+- Authors: GoldskinMC
+- Copyright: Required Notice: Copyright (c) 2026 GoldskinMC (https://github.com/Goldsk1n/CreateLightworks)
+- Size: 784,276 bytes
+- SHA-256: `c2b488f88f856ef9a42f44a5d8de5d37619edbed9b457d481f23a9fee1141d32`
+- SHA-1: `77c923addbf66639db54fa81cb4f381eaae5f45e`
+- SHA-512: `cdeba159df1c641e2cb9e349f30e4da3f185f998ae060df4f246b327e80b88d4b2f49b9bef158cd4dce90fee00af00b1b1e8fdaf4adf05afc22e0e0a0dbcbd40`
+- Upstream: https://www.curseforge.com/minecraft/mc-mods/create-lightworks
+- Source: https://github.com/Goldsk1n/CreateLightworks
+- Embedded licence file: `LICENSE_lightworks` in the JAR; attached as `createlightworks-neoforge-1.21.1-1.3.1-LICENSE_lightworks.txt` (SHA-256 `0ad048aa06c47ec7ccf012007573ab8f06351fbe68604d747028c721c1fc44ee`)
+- Bundled nested components (unchanged inside the JAR): Sable Companion Common 1.21.1-1.4.2 (`META-INF/jarjar/sable-companion-common-1.21.1-1.4.2.jar`) — Sable PolyForm Shield 1.0.0 (Copyright RyanHCode; see Sable-PolyForm-Shield-1.0.0.txt).
+- Terms: PolyForm Shield 1.0.0 plus the upstream Additional Permissions, whose permission 1 allows using unmodified copies and distributing them as part of public or private modpacks and on servers. The Required Notice (`Copyright (c) 2026 GoldskinMC`) and full licence text are embedded in the JAR as `LICENSE_lightworks` and attached here.
+
+### SkyLands-Reimagined-NeoForge-1.21.1-v0.9.6.3.jar
+
+- Project: **Sky Lands: Reimagined** 0.9.6.3
+- Licence: **MIT License**
+- Authors: DeepCanionStudio, MacatMovie
+- Size: 25,898,602 bytes
+- SHA-256: `635a60c3cb8ccbe30c169e69b7dafabe49104526c4c318903f6bfba3d3310fc1`
+- SHA-1: `907266fcb2eb9e18d43989d93fff1a3b881b40b0`
+- SHA-512: `e6350e48fd365ccdefa47cf1d0c3a85749af3521bc7f15aad15d2cb3bf5bf73d544b81d523291145ef7149593631dab9671fd5a3aa0b1ab0aa05b09e6a078cb7`
+- Upstream: https://github.com/MacatMovie/SkyLands-Reimagined
+- Source: https://github.com/MacatMovie/SkyLands-Reimagined

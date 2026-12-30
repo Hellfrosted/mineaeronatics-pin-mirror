@@ -15,5 +15,10 @@ authors, credits and licence files; see `NOTICES.md` and `SOURCE-OFFER.md`.
 are not mirrored; they are tracked for split-out from the Modrinth-target pack in the
 [Mineaeronatics](https://github.com/Hellfrosted/mineaeronatics) repository.
 
-Release tag: `pins-2026-12-21` — 28 mod JARs plus their licence/notice texts, `NOTICES.md`,
-`SOURCE-OFFER.md`, `SHA256SUMS` and `SHA512SUMS`.
+Release tags:
+- `pins-2026-12-21` — initial mirror, 28 mod JARs plus their licence/notice texts.
+- `pins-2026-12-30` — six updated permitted-licence pins (Create: Step Up 0.4.0,
+  SkyLands Reimagined 0.9.6.3, AllTheLeaks 2.0.0, Create: Odometer 1.3.0, Create: Lightworks
+  1.3.1, Create: More Envelopes 6.0.0 / internal 10.0.0) plus their licence/notice texts,
+  `NOTICES.md`, `SOURCE-OFFER.md`, `SHA256SUMS` and `SHA512SUMS`. The `pins-2026-12-21`
+  release is preserved unchanged for provenance.

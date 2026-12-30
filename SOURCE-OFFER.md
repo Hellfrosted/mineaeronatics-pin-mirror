@@ -63,3 +63,30 @@ requests can be filed on those repositories.
 All-Rights-Reserved, custom-restricted or unknown-terms pins from the same CurseForge audit
 are **not** in this repository and are not redistributed here. See the Mineaeronatics issue
 tracker for the per-pin list and split-out record.
+
+## Update release `pins-2026-12-30` (six updated pins)
+
+This release contains no copyleft-licensed binaries. Upstream source locations and
+attribution/notice terms:
+
+- **AllTheLeaks 2.0.0** (`alltheleaks-2.0.0-1.21.1-neoforge.jar`) — MIT; author Uncandango.
+  Source: <https://github.com/pietro-lopes/AllTheLeaks>. Bundles the author's HeapLeaks 1.4.1
+  helper library (no separate licence file) and MixinSquared 0.3.9 (MIT, Copyright (c)
+  2023-present Bawnorton and 2022-present LlamaLad7).
+- **Create Aeronautics: Glass envelopes (More Envelopes)** (`create_more_envelopes-6.0.0-neoforge-1.21.1.jar`,
+  internal version 10.0.0) — MIT License; author __foxtrot_. Upstream:
+  <https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-more-envelopes>.
+- **Create: Aeronautics Odometer 1.3.0** (`create-odometer-neoforge-1.21.1-1.3.0.jar`) — MIT;
+  author diggydwarff. Source: <https://github.com/diggydwarff/create-odometer>.
+- **Create: Step Up 0.4.0** (`Create_Step_Up-1.21.1-0.4.0.jar`) — MIT, Copyright (c) 2026
+  ModDew. Upstream: <https://www.curseforge.com/minecraft/mc-mods/create-step-up>.
+- **Create: Lightworks 1.3.1** (`createlightworks-neoforge-1.21.1-1.3.1.jar`) — PolyForm
+  Shield 1.0.0 with Required Notice `Copyright (c) 2026 GoldskinMC` and upstream Additional
+  Permissions, permission 1 of which allows using unmodified copies and distributing them as
+  part of public or private modpacks and on servers. Source:
+  <https://github.com/Goldsk1n/CreateLightworks>. Bundled nested
+  `sable-companion-common-1.21.1-1.4.2.jar` is Sable (RyanHCode) under PolyForm Shield 1.0.0
+  — see `Sable-PolyForm-Shield-1.0.0.txt`.
+- **Sky Lands: Reimagined 0.9.6.3** (`SkyLands-Reimagined-NeoForge-1.21.1-v0.9.6.3.jar`) —
+  MIT License; authors DeepCanionStudio, MacatMovie. Source:
+  <https://github.com/MacatMovie/SkyLands-Reimagined>.
