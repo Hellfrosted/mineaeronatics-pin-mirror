@@ -476,3 +476,20 @@ The sections above document release `pins-2026-12-21` and remain unchanged for p
 - SHA-512: `e6350e48fd365ccdefa47cf1d0c3a85749af3521bc7f15aad15d2cb3bf5bf73d544b81d523291145ef7149593631dab9671fd5a3aa0b1ab0aa05b09e6a078cb7`
 - Upstream: https://github.com/MacatMovie/SkyLands-Reimagined
 - Source: https://github.com/MacatMovie/SkyLands-Reimagined
+
+
+## Update release `pins-2026-12-31` (ComputerCraft CEE Addon)
+
+### computercraft_cee_addon-1.1.0c8b619a.jar
+
+- Project: **ComputerCraft CEE Addon** 1.1.0
+- Licence: **Code MIT; Assets All Rights Reserved (embedded licence explicitly permits including the unaltered mod JAR in a modpack)**
+- Authors: newclear
+- Size: 3,647,752 bytes
+- SHA-256: `ed5acdc543a1e9ef1d3ad83a29c9e00cdde6d2bfcdf81ca248d2d10d3f8c6daf`
+- SHA-1: `b1b5c47ec89972fe5ba164b82e50e7062f13f6d3`
+- SHA-512: `9a1a45168dd1242d0850343be2b92b9099f46fccd6225a93cc27ee63d2a1ba81c61d4bbb01af6976943c06c56b435265624412633c0799f2b65003cb44484ecf`
+- Project page: none found on Modrinth or GitHub as of 2026-12-31; unmodified build supplied by the pack owner.
+- Embedded licence file: `LICENSE` in the JAR; attached as `computercraft_cee_addon-1.1.0-LICENSE.txt` (SHA-256 `327f978fb243312665d8d1e7acddd42a3dc1cdecd9d2e12de465978c8166dbd4`)
+- Bundled nested components (unchanged inside the JAR): Sable Companion Common 21.1.1-1.6.0 (`META-INF/jarjar/sable-companion-common-1.21.1-1.6.0.jar`) — MIT, Copyright (c) 2026 RyanHCode.
+- Terms: The embedded `LICENSE` splits code (MIT) and assets (All Rights Reserved); it states that including the unaltered mod JAR in a modpack is allowed. This mirror stores the JAR unmodified solely as the download host for the Mineaeronatics `.mrpack` external pin. Credits (from `META-INF/neoforge.mods.toml`): addon for Create Electro Energetics by george_vi and CC: Tweaked by dan200 and SquidDev; Data Scriber approach follows Create by The Create Team (MIT); in-world keyboard adapted from Create: Aeronautics by the Creators of Aeronautics team; rack idea from CCX by Awesomebossdj7 (CC BY-SA 4.0, no code used); Sable Companion by RyanHCode and Ocelot (MIT, bundled).

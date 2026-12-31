@@ -90,3 +90,19 @@ attribution/notice terms:
 - **Sky Lands: Reimagined 0.9.6.3** (`SkyLands-Reimagined-NeoForge-1.21.1-v0.9.6.3.jar`) —
   MIT License; authors DeepCanionStudio, MacatMovie. Source:
   <https://github.com/MacatMovie/SkyLands-Reimagined>.
+
+
+## Update release `pins-2026-12-31` (ComputerCraft CEE Addon)
+
+This release contains no copyleft-licensed binaries authored by the mirrored project.
+
+- **ComputerCraft CEE Addon 1.1.0** (`computercraft_cee_addon-1.1.0c8b619a.jar`) — code MIT,
+  assets All Rights Reserved; author newclear. The embedded `LICENSE` explicitly allows
+  including the unaltered mod JAR in a modpack; this mirror hosts the unaltered JAR solely as
+  the allowed `.mrpack` download host for the Mineaeronatics pack. The JAR's credits
+  acknowledge adapted portions from CC: Tweaked (dan200, SquidDev; MPL-2.0 text embedded as
+  `META-INF/LICENSES/MPL-2.0.txt`, attached here as
+  `computercraft_cee_addon-1.1.0-MPL-2.0.txt`), Create Electro Energetics (george_vi), and
+  Create: Aeronautics (the Creators of Aeronautics team); no separate source repository was
+  located for this build as of 2026-12-31. Bundled nested Sable Companion Common 21.1.1-1.6.0
+  is MIT, Copyright (c) 2026 RyanHCode.
